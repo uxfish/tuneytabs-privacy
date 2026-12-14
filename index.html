@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the TuneyTabs Chrome extension.">
+  <title>Privacy Policy — TuneyTabs</title>
+  <style>
+    :root{color-scheme:dark;--bg:#171717;--panel:#202020;--text:#f1f1f1;--muted:#b6b6b6;--line:#383838;--accent:#b8d8c4}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    main{max-width:850px;margin:0 auto;padding:64px 24px 88px}header{padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:34px}
+    .brand{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+    h1{font-size:clamp(34px,6vw,48px);line-height:1.12;letter-spacing:-.04em;margin:18px 0 10px}
+    .updated{color:var(--muted);font-size:14px}h2{font-size:21px;letter-spacing:-.02em;margin:34px 0 10px}
+    p,li{color:#dedede}a{color:var(--accent);text-underline-offset:3px}ul{padding-left:22px}
+    .note{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:24px 0}
+    footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">TuneyTabs</div>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Effective date: 14 December 2026</div>
+  </header>
+
+  <p>This Privacy Policy explains how the TuneyTabs Chrome extension (“TuneyTabs”, “we”, “us”) handles information when you use the extension to capture browser-tab audio and organise recordings in a personal music library.</p>
+
+  <h2>1. Information TuneyTabs handles</h2>
+  <ul>
+    <li><strong>Audio recordings:</strong> Audio captured from a browser tab is processed by the extension and saved locally to the recording location you configure. Recent or temporary recordings may be held in extension-managed browser storage before being saved. TuneyTabs does not upload the recorded audio to its own servers.</li>
+    <li><strong>Recording and track information:</strong> TuneyTabs may read available playback and page metadata, such as track title, artist, album, artwork references, duration and source identifiers, from supported pages and browser media signals. This information is used to label, organise and identify your recordings.</li>
+    <li><strong>Library information:</strong> Your catalogue, metadata, tags, artwork data, identification results, review history and settings are stored locally in your browser profile and/or in the recording files and folder you select.</li>
+    <li><strong>Folder access:</strong> If you connect a folder, TuneyTabs retains the browser-granted directory handle and uses it to access recordings in that folder for the features you request. The browser controls the permission granted to the extension.</li>
+    <li><strong>AcoustID connection information:</strong> If you choose to connect AcoustID, TuneyTabs stores the AcoustID user key and connection state in local extension storage.</li>
+  </ul>
+
+  <h2>2. Audio identification and third-party services</h2>
+  <p>Some optional identification and metadata features communicate with third-party services. Those services receive the information required for the particular request and process it under their own terms and privacy policies.</p>
+  <ul>
+    <li><strong>AcoustID:</strong> When you connect AcoustID and run audio identification, TuneyTabs creates an audio fingerprint locally and sends the fingerprint, its duration, the TuneyTabs AcoustID application identifier and your AcoustID user key to the AcoustID API to look for a match. The recorded audio itself is not included in that fingerprint lookup request. Connecting AcoustID also involves requests to AcoustID to create and check the connection.</li>
+    <li><strong>MusicBrainz:</strong> When a recording has MusicBrainz recording identifiers available, TuneyTabs may request related public music metadata, including recording, artist, release, contributor and genre information. These requests identify the relevant MusicBrainz recording.</li>
+    <li><strong>Cover Art Archive:</strong> TuneyTabs may request release artwork information and artwork images from the Cover Art Archive when available.</li>
+    <li><strong>Source artwork hosts:</strong> TuneyTabs may retrieve artwork images from image URLs supplied by supported source pages or metadata, where needed to display or save selected artwork.</li>
+  </ul>
+  <p>Third-party services may receive ordinary technical information associated with network requests, such as your IP address, request time and standard request metadata. Their handling of that information is governed by their own policies.</p>
+
+  <h2>3. How information is used</h2>
+  <p>TuneyTabs uses the information described above to capture and save audio, identify tracks when you request identification, retrieve music metadata and artwork, organise your personal library, support editing and review, and maintain your preferences and connection state. TuneyTabs does not operate an account-based cloud library or its own service that collects your recordings.</p>
+
+  <h2>4. Sharing and sale</h2>
+  <p>TuneyTabs does not sell your personal information. TuneyTabs does not send your recorded audio to its own servers. Information is sent to the third-party services described in Section 2 when you use the related connection, identification or metadata features. TuneyTabs does not otherwise disclose your local library or recordings to us.</p>
+
+  <h2>5. Data retention and deletion</h2>
+  <p>Your recordings and library information remain in the local folder and browser storage where they were saved until you delete them or clear the relevant browser or extension data. You can delete recordings and clear the local Library database using the controls provided by TuneyTabs. Removing the extension or clearing browser data may also remove extension-managed local data. Files saved in a folder you selected may remain there until you delete them yourself.</p>
+  <p>If you disconnect AcoustID, TuneyTabs removes the stored connection information through its disconnect flow. This does not delete recordings or metadata already stored in your Library.</p>
+
+  <h2>6. Security</h2>
+  <p>TuneyTabs is designed to keep recordings and Library data on your device and in the storage location you choose. Browser storage and folder permissions are managed by Chrome. No method of local or internet transmission or storage is completely secure, and you are responsible for the security of your device and selected storage location.</p>
+
+  <h2>7. Children</h2>
+  <p>TuneyTabs is a general-purpose browser extension and is not designed specifically to collect personal information from children.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>This policy may be updated when TuneyTabs features or data practices change. The effective date at the top of this page indicates when this version took effect.</p>
+
+  <h2>9. Contact</h2>
+  <p>For privacy questions or data-related requests, contact <a href="mailto:anand@uxfish.in">anand@uxfish.in</a>.</p>
+
+  <footer>© 2026 TuneyTabs. This page describes the privacy practices of the TuneyTabs Chrome extension.</footer>
+</main>
+</body>
+</html>
